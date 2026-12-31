@@ -1,0 +1,49 @@
+{
+  "name": "urgesta/craft-data-mask",
+  "description": "One console command that replaces user names, emails, addresses and the text fields you list with made-up values in a local or staging copy of your database.",
+  "type": "craft-plugin",
+  "keywords": [
+    "craft",
+    "craftcms",
+    "plugin",
+    "privacy",
+    "anonymise",
+    "staging",
+    "database"
+  ],
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "Urgesta AS"
+    }
+  ],
+  "require": {
+    "php": ">=8.2",
+    "craftcms/cms": "^5.0.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.5 || ^11.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "urgesta\\datamask\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "urgesta\\datamask\\tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "handle": "urgesta-data-mask",
+    "name": "Data Mask",
+    "developer": "Urgesta AS",
+    "documentationUrl": "https://github.com/norwaychris1/craft-data-mask/blob/main/README.md",
+    "class": "urgesta\\datamask\\Plugin",
+    "changelogUrl": "https://raw.githubusercontent.com/norwaychris1/craft-data-mask/main/CHANGELOG.md"
+  },
+  "support": {
+    "issues": "https://github.com/norwaychris1/craft-data-mask/issues",
+    "docs": "https://github.com/norwaychris1/craft-data-mask/blob/main/README.md"
+  }
+}
